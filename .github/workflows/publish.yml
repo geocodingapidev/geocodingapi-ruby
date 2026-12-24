@@ -21,3 +21,4 @@ jobs:
       - uses: rubygems/release-gem@v1
         with:
           setup-bundler: false
+          owner: '259462'
