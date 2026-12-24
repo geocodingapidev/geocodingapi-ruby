@@ -18,7 +18,9 @@ jobs:
           ruby-version: '3.3'
       - run: gem install minitest
       - run: ruby -Ilib:test test/client_test.rb
-      - uses: rubygems/release-gem@v1
+      - uses: rubygems/configure-rubygems-credentials@v1
         with:
-          setup-bundler: false
-          owner: '259462'
+          owner: "259462"
+      - run: |
+          gem build geocodingapi.gemspec
+          gem push geocodingapi-*.gem
