@@ -18,7 +18,7 @@ jobs:
           ruby-version: '3.3'
       - run: gem install minitest
       - run: ruby -Ilib:test test/client_test.rb
-      - uses: rubygems/configure-rubygems-credentials@v1
+      - uses: rubygems/configure-rubygems-credentials@v2.2.0
         with:
           owner: "259462"
       - run: |
